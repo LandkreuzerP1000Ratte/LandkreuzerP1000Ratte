@@ -2,22 +2,8 @@
 
 # Hi, I'm Landkreuzer or Landi 👋
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Systemd-logo.svg"/>
+<img src="https://s3-eu-west-1.amazonaws.com/tpd/logos/65e7978021629769589179e9/0x0.png"/>
 
 ### Software Engeener at my School☠️☠️☠️  
 ### Focus on Python & Java
-
----
 </div>
-
-## 🧑‍💻 A little more about me...
-
-```kotlin
-val Land = Developer(
-    pronouns = "he/him",
-    age = Why do you wanna know that 🤨,
-    code = listOf("C#", "Css", "Html", "Python"),
-    tools = listOf("VS code", "My Pc", "Stackoverflow"),
-    ),
-    currentFocus = "Making a Python Library Software for my School"
-)
